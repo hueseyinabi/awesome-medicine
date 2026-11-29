@@ -55,6 +55,7 @@
 | **[EyeWiki](https://eyewiki.org/)**                                                                              | Wiki der amerikanischen Fachgesellschaft für Auge.                                                                               |
 | **[Urologie-Lehrbuch](https://www.urologielehrbuch.de/index.html)**                                              | –                                                                                                                                |
 | **[Wikipedia Medizin](https://en.wikipedia.org/wiki/Portal:Medicine)**                                           | Wikipedia für MedizinerInnen (Alternativ: mdwiki.org).                                                                           |
+| **[MDWiki](https://mdwiki.org/wiki/Main_Page)** |  |
 | **[Onkopedia](https://www.onkopedia.com/de)**                                                                    | –                                                                                                                                |
 | **[Projekt Anki](https://linktr.ee/anki_lokal)**                                                                 | Anki-Decks des BVMD                                                                                                              |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
@@ -135,6 +136,7 @@ There are many websites that offer video courses for entirely free. I collect th
 | **[Yale Radiology - Introduction to Radiology](https://www.youtube.com/playlist?list=PLMoHC7ioYlMb7L-EWLGCRO1iFICy0CP6F)** | good primer for radiology |
 | **[Yale Radiology - Neuroradiology](https://www.youtube.com/playlist?list=PLMoHC7ioYlMYqJDVNuoIDFIksoTFJwU6b)** | not watched yet, but saved here for future self |
 | **[Mainzer Medizinische Gesellschaft](https://www.mg-mainz.de/Videoarchiv.htm)** |  |
+| **[Osmosis](https://commons.wikimedia.org/wiki/Category:Videos_from_Osmosis)** | amazing videos about all kinds of diseases ([BackUp](https://archive.org/details/open-osmosis-videos-2015-2018)) |
 
 ## basic sciences
 
