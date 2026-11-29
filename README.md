@@ -61,6 +61,7 @@
 | **[Onkopedia](https://www.onkopedia.com/de)**                                                                    | –                                                                                                                                |
 | **[Projekt Anki](https://linktr.ee/anki_lokal)**                                                                 | Anki-Decks des BVMD                                                                                                              |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
+| **[Protein Lounge](https://proteinlounge.com/all_pathway.php)** | proteins do be chillin |
 
 ## 🎓 Research Resources
 
