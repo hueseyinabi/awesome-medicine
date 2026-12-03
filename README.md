@@ -8,7 +8,7 @@
 |:----------------------------------------- |:------------------------------------ |
 | **[Pomofocus](https://pomofocus.io/)**    | Mein Lieblings-Webtool für Pomodoro. |
 | **[Excalidraw](https://excalidraw.com/)** | Beste Whiteboard-App.                |
-| **[Nightwave Plaza](https://plaza.one/)** | tolles Lofi-Internetradio            |
+| **[ampcast](https://ampcast.app/)** | favorite music player rn            |
 
 ## 🩺 Clinical Resources
 
