@@ -1,9 +1,6 @@
-# Gutenberg
 **curated link collection for clinical work, research an general productivity 🔗**
 
 ---
-
-# useful links for work & uni
 
 ## 🛠️ Productivity Tools
 
@@ -62,6 +59,7 @@
 | **[Projekt Anki](https://linktr.ee/anki_lokal)**                                                                 | Anki-Decks des BVMD                                                                                                              |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
 | **[Protein Lounge](https://proteinlounge.com/all_pathway.php)** | proteins do be chillin |
+| **[BPB](https://www.bpb.de/themen/gesundheit/gesundheitspolitik/)** | |
 
 ## 🎓 Research Resources
 
@@ -140,6 +138,7 @@ There are many websites that offer video courses for entirely free. I collect th
 | **[Yale Radiology - Neuroradiology](https://www.youtube.com/playlist?list=PLMoHC7ioYlMYqJDVNuoIDFIksoTFJwU6b)** | not watched yet, but saved here for future self |
 | **[Mainzer Medizinische Gesellschaft](https://www.mg-mainz.de/Videoarchiv.htm)** |  |
 | **[Osmosis](https://commons.wikimedia.org/wiki/Category:Videos_from_Osmosis)** | amazing videos about all kinds of diseases ([BackUp](https://archive.org/details/open-osmosis-videos-2015-2018)) |
+| **[DID-ACT](https://did-act.eu/)** | EU initiative / course for clinical reasoning |
 
 ## medical research
 
@@ -154,3 +153,15 @@ There are many websites that offer video courses for entirely free. I collect th
 | **[Khan Academy](https://www.khanacademy.org/)** | - |
 | **[The Human Brain by Nancy Kanwisher](https://www.youtube.com/playlist?list=PLpXfHEl2fzl6JWpKGs4w2X2laduGk9xY3)** | only watched parts of it, seems interesting |
 | **[UBC neuroanatomy 1](https://www.youtube.com/playlist?list=PL242bEng6nyIdshvi_ZUid_i3YctT75q9)**, **[UBC neuroanatomy 2](https://www.youtube.com/playlist?list=PL242bEng6nyKzgM8O75S4N-RFllWmJ-jY)**, **[UBC neuroanatomy 3](https://www.youtube.com/playlist?list=PL242bEng6nyKO7p6GOdQVf-kXRN_nFvus)** | only watched a few videos, but saved here nonetheless |
+
+---
+
+## uni/work-tools
+
+This is only relevant to me:
+
+| Link | Beschreibung |
+|:--|:--|
+| **[JGU moodle](https://moodle.uni-mainz.de/)** | - |
+| **[JGU AI Tools](https://ki-chat.uni-mainz.de/)** | - |
+
