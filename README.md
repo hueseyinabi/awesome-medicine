@@ -165,3 +165,10 @@ This is only relevant to me:
 | **[JGU moodle](https://moodle.uni-mainz.de/)** | - |
 | **[JGU AI Tools](https://ki-chat.uni-mainz.de/)** | - |
 
+---
+
+## MISC
+
+| Link | Beschreibung |
+|:--|:--|
+| **[more awesome stuff](https://project-awesome.org/)** | - |
