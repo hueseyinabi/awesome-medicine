@@ -1,7 +1,3 @@
----
-title: "'gutenberg' 🔗 my link collection"
----
-
 **curated link collection for clinical work, research an general productivity 🔗**
 
 ---
