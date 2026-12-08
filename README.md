@@ -58,6 +58,7 @@
 | **[Onkopedia](https://www.onkopedia.com/de)**                                                                    | –                                                                                                                                |
 | **[Projekt Anki](https://linktr.ee/anki_lokal)**                                                                 | Anki-Decks des BVMD                                                                                                              |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
+| **[Pathorama/PathoPic](https://www.pathorama.ch/)** | beste seite für die pathoklausur-vorbereitung imoo |
 | **[Protein Lounge](https://proteinlounge.com/all_pathway.php)** | proteins do be chillin |
 | **[BPB](https://www.bpb.de/themen/gesundheit/gesundheitspolitik/)** | |
 
@@ -158,12 +159,7 @@ There are many websites that offer video courses for entirely free. I collect th
 
 ## uni/work-tools
 
-This is only relevant to me:
-
-| Link | Beschreibung |
-|:--|:--|
-| **[JGU moodle](https://moodle.uni-mainz.de/)** | - |
-| **[JGU AI Tools](https://ki-chat.uni-mainz.de/)** | - |
+This is only relevant to me: [gutenberg](https://hueseyinabi.github.io/awesome-medicine/gutenberg)
 
 ---
 
