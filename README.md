@@ -147,6 +147,7 @@ There are many websites that offer video courses for entirely free. I collect th
 | Link | Beschreibung |
 |:--|:--|
 | **[IPPCR by NIH](https://www.youtube.com/playlist?list=PL7G3Prw-ZdhyWE45gxEoojyvgZoNsudjL)** ||
+| **[BioImageBook](https://bioimagebook.github.io/)** | Pete Bankhead's textbook about bioimage analysis |
 
 ## basic sciences
 
