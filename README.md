@@ -110,9 +110,9 @@
 
 ---
 
-# Fee Video Courses & Initiatives
+# Open Knowledge Appreciation Corner
 
-There are many websites that offer video courses for entirely free. I collect them here, so my browser tabs don't become cluttered.
+There are many websites & initiatives that offer high-quality video courses and textbooks for entirely free. I collect them here, so my browser tabs don't become cluttered.
 
 ## general
 
