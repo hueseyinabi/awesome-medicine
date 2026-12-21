@@ -110,6 +110,15 @@
 
 ---
 
+# medical news
+
+| Link | Beschreibung |
+|:--|:--|
+| **[Deutsche Medizinische Wochenschrift](https://www.thieme-connect.de/products/ejournals/journal/10.1055/s-00000011)** | - |
+| **[DGNeurologie](https://www.springermedizin.de/dgneurologie/16099886)** | - |
+
+---
+
 # Open Knowledge Appreciation Corner
 
 There are many websites & initiatives that offer high-quality video courses and textbooks for entirely free. I collect them here, so my browser tabs don't become cluttered.
