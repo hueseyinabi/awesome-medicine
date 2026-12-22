@@ -53,8 +53,7 @@
 | **[StatistikGuru](https://statistikguru.de/)**                                                                   | Von einem Psychologie-Dozenten aus Mainz.                                                                                        |
 | **[EyeWiki](https://eyewiki.org/)**                                                                              | Wiki der amerikanischen Fachgesellschaft für Auge.                                                                               |
 | **[Urologie-Lehrbuch](https://www.urologielehrbuch.de/index.html)**                                              | –                                                                                                                                |
-| **[Wikipedia Medizin](https://en.wikipedia.org/wiki/Portal:Medicine)**                                           | Wikipedia für MedizinerInnen (Alternativ: mdwiki.org).                                                                           |
-| **[MDWiki](https://mdwiki.org/wiki/Main_Page)** |  |
+| **[MDWiki](https://mdwiki.org/wiki/Main_Page)** | Wikipedia für MedizinerInnen ([Unterschied zu Wikipedia](https://www.linkedin.com/posts/wiki-project-med-foundation-inc_main-page-activity-7418148316846370816-BZwh))  |
 | **[Onkopedia](https://www.onkopedia.com/de)**                                                                    | –                                                                                                                                |
 | **[Projekt Anki](https://linktr.ee/anki_lokal)**                                                                 | Anki-Decks des BVMD                                                                                                              |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
@@ -149,7 +148,7 @@ There are many websites & initiatives that offer high-quality video courses and 
 | **[Yale Radiology - Introduction to Radiology](https://www.youtube.com/playlist?list=PLMoHC7ioYlMb7L-EWLGCRO1iFICy0CP6F)** | good primer for radiology |
 | **[Yale Radiology - Neuroradiology](https://www.youtube.com/playlist?list=PLMoHC7ioYlMYqJDVNuoIDFIksoTFJwU6b)** | not watched yet, but saved here for future self |
 | **[Mainzer Medizinische Gesellschaft](https://www.mg-mainz.de/Videoarchiv.htm)** |  |
-| **[Osmosis](https://commons.wikimedia.org/wiki/Category:Videos_from_Osmosis)** | amazing videos about all kinds of diseases ([BackUp](https://archive.org/details/open-osmosis-videos-2015-2018)) |
+| **[Osmosis](https://commons.wikimedia.org/wiki/Category:Videos_from_Osmosis)** | amazing videos about all kinds of diseases, now integrated into MDWiki ([BackUp](https://archive.org/details/open-osmosis-videos-2015-2018)) |
 | **[DID-ACT](https://did-act.eu/)** | EU initiative / course for clinical reasoning |
 
 ## medical research
