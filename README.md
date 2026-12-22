@@ -65,47 +65,43 @@
 
 | Link | Beschreibung |
 |:--|:--|
-| **[PubPeer](https://www.pubpeer.com/)** | – |
-| **[Citation Generator](https://www.scribbr.com/citation/generator/)** | – |
-| **[ResearchRabbit](https://www.researchrabbit.ai/)** | – |
-| **[Consensus](https://consensus.app/)** | KI-basierte Suchmaschine für wissenschaftliche Literatur. |
-| **[medRxiv](https://www.medrxiv.org/)** | Preprint-Server für Medizin. |
-| **[Destatis](https://www.destatis.de/DE/Home/_inhalt.html)** | Statistisches Bundesamt der BRD. |
-| **[Statista](https://de.statista.com/)** | – |
-| **[bioRxiv](https://www.biorxiv.org/)** | Preprint-Server für Biologie. |
-| **[arXiv](https://arxiv.org/)** | Paper zu nicht-medizinischen Inhalten. |
-| **[Ergo-Log](https://ergo-log.com/)** | Paper zu Wellness/Fitness. |
-| **[Cochrane](https://www.cochranelibrary.com/)** | Beste Ressource für Sekundärforschung. |
-| **[PubMed](https://pubmed.ncbi.nlm.nih.gov/?otool=ideubmlib)** | – |
-| **[ResearchGate](https://www.researchgate.net/)** | Social-Plattform für AkademikerInnen. |
-| **[Google Scholar](https://scholar.google.de/)** | – |
-| **[Retraction Watch](https://retractionwatch.com/)** | – |
-| **[Mermaid](https://mermaid.live/)** | – |
-| **[R Package Dokumentation](https://rdrr.io/)** | Über alle verbreiteten Dokumentationen hinweg. |
-| **[Bookdown](https://bookdown.org/)** | Nachschlagewerke zu allen Fragen rund um R. |
-| **[R Graph Gallery](https://r-graph-gallery.com/)** | Inspo für Grafiken. |
-| **[R Cheatsheets](https://posit.co/resources/cheatsheets/)** | – |
 | **[Zotero](https://www.zotero.org/hueseyin_abi/library)** | – |
+| **[Destatis](https://www.destatis.de/DE/Home/_inhalt.html)**, [Statista](https://de.statista.com/) | Statistisches Bundesamt |
+| **[medRxiv](https://www.medrxiv.org/)**, [bioRxiv](https://www.biorxiv.org/) | Preprint-Server für Medizin & Life Sciences. |
+| [Ergo-Log](https://ergo-log.com/) | Paper zu Wellness/Fitness. |
+| [Cochrane](https://www.cochranelibrary.com/) | Beste Ressource für Sekundärforschung. |
+| **[PubMed](https://pubmed.ncbi.nlm.nih.gov/?otool=ideubmlib)** | – |
+| [ResearchGate](https://www.researchgate.net/) | Social-Plattform für AkademikerInnen. |
+| [Google Scholar](https://scholar.google.de/) | – |
+| [Retraction Watch](https://retractionwatch.com/) | – |
+| [PubPeer](https://www.pubpeer.com/) | – |
+| [Citation Generator](https://www.scribbr.com/citation/generator/) | – |
+| [ResearchRabbit](https://www.researchrabbit.ai/) | – |
+| [Consensus](https://consensus.app/) | KI-basierte Suchmaschine für wissenschaftliche Literatur. |
+| [R Package Dokumentation](https://rdrr.io/) | Über alle verbreiteten Dokumentationen hinweg. |
+| [Bookdown](https://bookdown.org/) | Nachschlagewerke zu allen Fragen rund um R. |
+| [R Graph Gallery](https://r-graph-gallery.com/) | Inspo für Grafiken. |
+| [R Cheatsheets](https://posit.co/resources/cheatsheets/) | – |
 
 ## 🎨 graphical tools for presentations and papers
 
 | Link | Beschreibung |
 |:--|:--|
-| **[Canva](https://www.canva.com/)** | – |
-| **[Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page)** | – |
-| **[Pixabay](https://pixabay.com/)** | – |
-| **[Pexels](https://www.pexels.com/)** | – |
-| **[Reshot](https://www.reshot.com/)** | – |
-| **[Haikei](https://haikei.app/)** | – |
+| [Canva](https://www.canva.com/) | – |
+| [Wikimedia Commons](https://commons.wikimedia.org/wiki/Main_Page) | – |
+| [Pixabay](https://pixabay.com/) | free stock photos |
+| [Haikei](https://haikei.app/) | – |
 | **[Bioicons + Draw.io](https://app.diagrams.net/?splash=0&clibs=Uhttps://bioicons.com/drawio-lib/Bioicons-Scientific_graphs.xml)** | = ❤️ (weitere Bioicons-Bibliotheken in Draw.io über *+ More Shapes* nachladen) |
-| **[SciDraw](https://scidraw.io/)** | – |
+| [SciDraw](https://scidraw.io/), [servier medical art](https://smart.servier.com/image-kits-by-category/) | more life science related vector graphics |
+| [CellCartoons](https://cellcartoons.net/) | lovely immunology cartoons  |
+| **[Mermaid](https://mermaid.live/)** | – |
 
 ## 📃 document tools
 
 | Link | Beschreibung |
 |:--|:--|
 | **[PDF24](https://tools.pdf24.org/)** | Bestes kostenloses PDF-Toolkit. |
-| **[wormhole](https://wormhole.app/)** | simple file sharing |
+| [wormhole](https://wormhole.app/) | simple file sharing |
 
 ---
 
