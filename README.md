@@ -116,6 +116,7 @@
 |:--|:--|
 | **[Deutsche Medizinische Wochenschrift](https://www.thieme-connect.de/products/ejournals/journal/10.1055/s-00000011)** | - |
 | **[DGNeurologie](https://www.springermedizin.de/dgneurologie/16099886)** | - |
+| **[Epidemiologisches Bulletin](https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/epidemiologisches-bulletin-node.html)** | - |
 
 ---
 
