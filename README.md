@@ -29,6 +29,7 @@
 | [Notfallguru](https://www.notfallguru.de/) | coole Website für Notfallmedizin |
 | [Examine.com](https://examine.com/)                            | Absolute Lieblings-Ressource für Supplement-Infos.           |
 | [DGE](https://www.dge.de/)                                    | Evidenzbasierte Infos & Tools zu Ernährung.                  |
+| **[Therapieinformationen der DGRh](https://www.dgrh.de/behandeln/therapieinformationen/)** | Merkblätter für Ärztinnen/Patientinnen zu Immunsuppressiva, hilfreich für Dokumentation |
 
 ## 📚 Databases, Books, Wikis & Atlases 
 
