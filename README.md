@@ -24,8 +24,7 @@
 | [Rote Liste](https://www.rote-liste.de/)                            | –                                                            |
 | **[MDCalc](https://www.mdcalc.com/)**                              | –                                                            |
 | [DGN One](https://www.dgn.org/)                                | –                                                            |
-| **[AWMF Leitlinien-Register](https://register.awmf.org/de/start)** | –                                                            |
-| [Leitlinienwatch](https://www.leitlinienwatch.de/)             | –                                                            |
+| [Leila PRO](https://webapp.leila.de/), **[AWMF Leitlinien-Register](https://register.awmf.org/de/start)**, [Leitlinienwatch](https://www.leitlinienwatch.de/) | Leitlinien-Tools                                                            |
 | [Notfallguru](https://www.notfallguru.de/) | coole Website für Notfallmedizin |
 | [Examine.com](https://examine.com/)                            | Absolute Lieblings-Ressource für Supplement-Infos.           |
 | [DGE](https://www.dge.de/)                                    | Evidenzbasierte Infos & Tools zu Ernährung.                  |
