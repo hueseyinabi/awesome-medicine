@@ -35,7 +35,7 @@
 
 | Link                                                                                                             | Beschreibung                                                                                                                     |
 |:---------------------------------------------------------------------------------------------------------------- |:-------------------------------------------------------------------------------------------------------------------------------- |
-| **[MDWiki](https://mdwiki.org/wiki/Main_Page)**, [Wikipedia](https://en.wikipedia.org/wiki/Portal:Medicine) | Wikipedia für MedizinerInnen  |
+| **[MDWiki](https://mdwiki.org/wiki/Main_Page)**, [Wikipedia](https://en.wikipedia.org/wiki/Portal:Medicine) | Lernplattform basierend auf Wikipedia für MedizinerInnen, [Hintergrundinfos](https://www.linkedin.com/posts/wiki-project-med-foundation-inc_main-page-activity-7418148316846370816-BZwh)  |
 | [EyeWiki](https://eyewiki.org/)                                                                              | Wiki der amerikanischen Fachgesellschaft für Auge.                                                                               |
 | [Onkopedia](https://www.onkopedia.com/de)                                                                    | –                                                                                                                                |
 | **[Neuropathology Web](https://neuropathology-web.org/)** | |
