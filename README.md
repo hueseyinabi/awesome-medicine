@@ -147,6 +147,7 @@ There are many websites & initiatives that offer high-quality video courses and 
 | **[Osmosis](https://commons.wikimedia.org/wiki/Category:Videos_from_Osmosis)** | amazing videos about all kinds of diseases, now integrated into MDWiki ([BackUp](https://archive.org/details/open-osmosis-videos-2015-2018)) |
 | **[DID-ACT](https://did-act.eu/)** | EU initiative / course for clinical reasoning |
 | [Urologie-Lehrbuch](https://www.urologielehrbuch.de/index.html)                                              | –                                                                                                                                |
+| [Skriptum-Rheumatologie](https://www.dgrh.de/lernen/ausbildung/skriptum-rheumatologie/) | offizielles Kompendium der DGRh |
 
 ## medical research
 
